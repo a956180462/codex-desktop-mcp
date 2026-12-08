@@ -1,0 +1,5 @@
+# Versions used for the verified Windows deployment; not a claim of latest versions.
+mcp-proxy==0.15.2
+mcp==1.30.0
+jsonschema==4.26.0
+httpx==0.28.1

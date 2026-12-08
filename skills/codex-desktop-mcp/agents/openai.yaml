@@ -1,0 +1,4 @@
+interface:
+  display_name: "桌面 Codex 远程 MCP"
+  short_description: "连接真实桌面聊天，排查 Cloudflare 接入、异步任务去重与 Gemini OAuth 关联"
+  default_prompt: "使用 $codex-desktop-mcp 检查并维护当前桌面 Codex 的远程 MCP 接入。"
